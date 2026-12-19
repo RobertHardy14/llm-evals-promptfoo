@@ -24,7 +24,9 @@ def test_contract():
 @pytest.mark.parametrize("caso", CONFIG["tests"])
 def test_tests(caso):
     assert caso["description"].strip(), "description must not be empty"
-    assert "user_input" in caso["vars"], "user_input must be in vars" and caso["vars"]["user_input"].strip()
+    # assert "user_input" in caso["vars"], "user_input must be in vars" and caso["vars"]["user_input"].strip()
+    assert "user_input" in caso["vars"], "user_input must be in vars"
+    assert caso["vars"]["user_input"].strip(), "user_input must not be empty"
     assert len(caso["assert"]) > 0, "assert must not be empty" 
     for assertion in caso["assert"]:
         assert "type" in assertion, "type must be in assertion"
