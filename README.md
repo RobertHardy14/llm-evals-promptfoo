@@ -34,7 +34,7 @@ npm.cmd run eval
 npm.cmd run view
 ```
 
-The target provider is `openai:codex-sdk`. The YAML does not pin a model, so Codex CLI chooses its default. Each test also has LLM-rubric grading; evaluations can consume substantial Codex quota. Prefer a one-case smoke test and low reasoning effort before any full run.
+Both the assistant and the LLM-rubric judge use `openai:codex-sdk` with `gpt-6-luna` and `low` reasoning effort. Evaluations can consume substantial Codex quota, so run the one-case smoke test before the full suite.
 
 ## Local outputs and credentials
 

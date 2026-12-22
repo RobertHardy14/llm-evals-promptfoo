@@ -11,6 +11,10 @@ node_modules/
 .promptfoo/
 eval-results/
 
+# Python
+__pycache__/
+.pytest_cache/
+
 # Logs
 *.log
 
